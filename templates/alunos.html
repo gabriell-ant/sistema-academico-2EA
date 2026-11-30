@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Alunos</title>
+</head>
+<body>
+    <h1>Lista de Alunos</h1>
+
+    {% for aluno in alunos %}
+        <h2>{{ aluno.nome }} {{ aluno.sobrenome }}</h2>
+        <p>E-mail: {{ aluno.email }}</p>
+        <p>Data de nascimento: {{ aluno.data_nascimento }}</p>
+
+        <h3>Cursos matriculados:</h3>
+
+        <ul>
+            {% for curso in aluno.cursos.all %}
+                <li>{{ curso.nome }}</li>
+            {% endfor %}
+        </ul>
+
+        <hr>
+    {% endfor %}
+
+</body>
+</html>

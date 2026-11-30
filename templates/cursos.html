@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos</title>
+</head>
+<body>
+    <h1>Lista de Cursos</h1>
+
+    {% for curso in cursos %}
+        <h2>{{ curso.nome }}</h2>
+        <p>Descrição: {{ curso.descricao }}</p>
+        <p>Carga horária: {{ curso.carga_horaria }} horas</p>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
